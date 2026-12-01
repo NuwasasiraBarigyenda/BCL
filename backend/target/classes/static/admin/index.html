@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin dashboard | Beitu Connections Limited</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/admin.css">
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+</head>
+<body class="admin">
+    <header class="adm-top">
+        <div class="wrap">
+            <strong>Beitu admin dashboard</strong>
+            <span>Signed in as <span id="who"></span> &nbsp; <a href="../index.html" class="light">View website</a> &nbsp; <button id="logout" type="button">Log out</button></span>
+        </div>
+    </header>
+    <div class="wrap">
+        <div class="banner" id="banner" hidden>
+            <strong>Security notice:</strong> you are still using the default password. Open the 
+            <em>Account</em> tab and change it now.
+        </div>
+        
+        <nav id="tabs" aria-label="Dashboard sections"></nav>
+        
+        <section class="panel" id="panel" aria-live="polite"></section>
+    </div>
+    <script src="../js/core.js" defer></script>
+    <script src="../js/admin.js" defer></script>
+</body>
+</html>

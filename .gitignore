@@ -1,0 +1,8 @@
+
+# Local data and secrets
+backend/data/
+backend/uploads/
+*.mv.db
+.env
+data/
+uploads/

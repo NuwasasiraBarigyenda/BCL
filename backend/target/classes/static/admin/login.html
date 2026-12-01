@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin login | Beitu Connections Limited</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/admin.css">
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+</head>
+<body class="admin">
+    <main class="login-box">
+        <img src="../images/logo-mark.png" alt="Beitu Connections Limited" width="97" height="44">
+        <h1>Admin login</h1>
+        <form id="login" novalidate>
+            <div>
+                <label for="username">Username</label>
+                <input id="username" name="username" required autocomplete="username">
+            </div>
+            <div>
+                <label for="password">Password</label>
+                <input id="password" name="password" type="password" required autocomplete="current-password">
+            </div>
+            <button class="btn" type="submit">Sign in</button>
+            <p class="notice error" id="msg" role="alert" tabindex="-1"></p>
+        </form>
+        <p><a href="../index.html">Back to website</a></p>
+    </main>
+    <script src="../js/core.js" defer></script>
+    <script src="../js/login.js" defer></script>
+</body>
+</html>
