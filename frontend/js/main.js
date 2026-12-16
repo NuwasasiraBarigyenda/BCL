@@ -7,3 +7,15 @@ if (menuBtn && menuEl) {
     menuBtn.setAttribute('aria-expanded', String(open));
   });
 }
+/* Partner logos: duplicate the set once for a seamless loop */
+const track = document.querySelector('.partner-grid');
+if (track) {
+  [...track.children].forEach((item) => {
+    const copy = item.cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    const img = copy.querySelector('img');
+    img.alt = '';
+    img.loading = 'eager';
+    track.append(copy);
+  });
+}

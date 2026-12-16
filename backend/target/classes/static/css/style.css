@@ -641,3 +641,81 @@ input:focus,select:focus,textarea:focus {
 .contact-split {
   align-items:start
 }
+
+/* Client logos (projects page). Tiles match each logo's own background so the JPG edges blend in. */
+.partners {
+  background:var(--bg);
+}
+.partners h2 {
+  text-align:center; margin-top:0;
+}
+.partner-grid {
+  list-style:none;
+  margin:2rem 0 0;
+  padding:0;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:var(--gap);
+}
+.partner {
+  flex:0 1 330px;
+  height:170px;
+  display:grid;
+  place-items:center;
+  padding:1rem;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:14px;
+  overflow:hidden;
+  transition:transform .25s, box-shadow .25s;
+}
+.partner img {
+  width:100%;
+  height:136px;
+  object-fit:contain;
+}
+.partner.dark {
+  background:#000;
+  border-color:#000;
+}
+.partner.wide {
+  flex-basis:500px;
+}
+@media (prefers-reduced-motion:reduce) { .partner { transition:none; }
+  .partner:hover { transform:none; } }
+.partner-scroll {
+  overflow:hidden;
+  margin-top:2rem;
+}
+.partner-grid {
+  flex-wrap:nowrap;
+  justify-content:flex-start;
+  width:max-content;
+  margin:0;
+  padding:8px 0 30px;
+  gap:0;
+  animation:partners-right 30s linear infinite;
+}
+.partner {
+  flex:0 0 260px;
+  margin-right:2rem;
+}
+.partner.wide {
+  flex-basis:420px;
+}
+
+@keyframes partners-right {
+  from { transform:translateX(-50%); }
+  to   { transform:translateX(0); }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .partner-grid {
+    animation:none;
+    flex-wrap:wrap;
+    justify-content:center;
+    width:auto;
+  }
+  .partner[aria-hidden] { display:none; }
+}
